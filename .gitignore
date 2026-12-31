@@ -1,0 +1,4 @@
+private-source/
+.vercel/
+node_modules/
+.env*
